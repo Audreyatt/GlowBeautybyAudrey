@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>GlowBeauty - Masque LED Anti-Âge</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">GlowBeauty</h1>
+      <nav>
+        <a href="#features">Avantages</a>
+        <a href="#howto">Comment ça marche</a>
+        <a href="#buy">Acheter</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div>
+        <h2>Le secret d’une peau éclatante ✨</h2>
+        <p>Notre masque LED révolutionnaire réduit les rides, illumine le teint et stimule la régénération cellulaire depuis chez vous.</p>
+        <a href="#buy" class="btn-buy">Je veux l’essayer</a>
+      </div>
+      <img src="produit.jpg" alt="Masque LED Beauté">
+    </div>
+  </section>
+
+  <section id="features" class="features container">
+    <h2>Pourquoi choisir GlowBeauty ?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>🌸 Anti-âge</h3>
+        <p>Réduit les rides et ridules grâce à la lumière rouge LED qui stimule le collagène.</p>
+      </div>
+      <div class="card">
+        <h3>🌸 Éclat immédiat</h3>
+        <p>Illumine et unifie le teint pour une peau visiblement plus fraîche.</p>
+      </div>
+      <div class="card">
+        <h3>🌸 Soin maison</h3>
+        <p>Un soin professionnel directement chez vous, simple et relaxant.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="howto" class="howto container">
+    <h2>Comment ça marche ?</h2>
+    <p>Le masque LED émet différentes longueurs d’onde adaptées aux besoins de votre peau : anti-âge, éclat, anti-imperfections. Utilisez-le 15 à 20 minutes par jour pour des résultats visibles en quelques semaines.</p>
+  </section>
+
+  <section id="buy" class="buy container">
+    <h2>Commandez maintenant 💖</h2>
+    <p>Offrez à votre peau le soin qu’elle mérite.</p>
+  <!-- Bouton PayPal -->
+  <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+    <input type="hidden" name="cmd" value="_xclick">
+    <!-- Remplace par ton email PayPal Business -->
+    <input type="hidden" name="business" value="ton-email-paypal@exemple.com">
+    <input type="hidden" name="item_name" value="Masque LED Beauté">
+    <input type="hidden" name="amount" value="89.90">
+    <input type="hidden" name="currency_code" value="EUR">
+    <input type="submit" value="Acheter avec PayPal" class="btn-buy big">
+  </form>
+</section>
+
+  <footer>
+    <p>© 2025 GlowBeauty. Tous droits réservés.</p>
+  </footer>
+</body>
+</html>

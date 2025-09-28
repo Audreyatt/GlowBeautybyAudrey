@@ -1,0 +1,121 @@
+/* Styles girly et modernes */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fff0f6;
+  color: #333;
+}
+
+header {
+  background: #ff69b4;
+  color: white;
+  padding: 1rem 0;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+nav a {
+  color: white;
+  margin: 0 1rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 3rem 0;
+}
+
+.hero-content h2 {
+  font-size: 2rem;
+  color: #d63384;
+}
+
+.hero img {
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Boutons */
+.btn-buy {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  background: linear-gradient(45deg, #ff69b4, #d63384);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-buy:hover {
+  background: linear-gradient(45deg, #d63384, #ff69b4);
+}
+
+.btn-buy.big {
+  font-size: 1.2rem;
+  padding: 1rem 2rem;
+}
+
+/* Features */
+.features {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.features .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Section HowTo */
+.howto {
+  background: #fff0f6;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+/* Buy section */
+.buy {
+  text-align: center;
+  padding: 3rem 0;
+  background: #ffe6f0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #ff69b4;
+  color: white;
+  margin-top: 2rem;
+}
